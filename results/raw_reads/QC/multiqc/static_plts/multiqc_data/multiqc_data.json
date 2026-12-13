@@ -1,0 +1,373 @@
+{
+    "report_multiqc_command": "/opt/miniconda3/envs/sratoolkits/bin/multiqc ./results/raw_reads/QC/fastqc --outdir ./results/raw_reads/QC/multiqc/static_plts --flat --export --force",
+    "report_data_sources": {
+        "FastQC": {
+            "all_sections": {
+                "SRR13739581_1": "/content/ShotgunMetagenomics/results/raw_reads/QC/fastqc/SRR13739581_1_fastqc.zip",
+                "SRR13739581_2": "/content/ShotgunMetagenomics/results/raw_reads/QC/fastqc/SRR13739581_2_fastqc.zip",
+                "SRR13739582_1": "/content/ShotgunMetagenomics/results/raw_reads/QC/fastqc/SRR13739582_1_fastqc.zip",
+                "SRR13739582_2": "/content/ShotgunMetagenomics/results/raw_reads/QC/fastqc/SRR13739582_2_fastqc.zip",
+                "SRR13739583_1": "/content/ShotgunMetagenomics/results/raw_reads/QC/fastqc/SRR13739583_1_fastqc.zip",
+                "SRR13739583_2": "/content/ShotgunMetagenomics/results/raw_reads/QC/fastqc/SRR13739583_2_fastqc.zip"
+            }
+        }
+    },
+    "report_general_stats_data": {
+        "fastqc": {
+            "SRR13739581_1": {
+                "total_sequences": 4667289.0,
+                "percent_gc": 44.0,
+                "avg_sequence_length": 122.84175481741113,
+                "median_sequence_length": 147,
+                "percent_duplicates": 6.772473620323922,
+                "percent_fails": 18.181818181818183
+            },
+            "SRR13739581_2": {
+                "total_sequences": 4667289.0,
+                "percent_gc": 44.0,
+                "avg_sequence_length": 123.06090794891853,
+                "median_sequence_length": 147,
+                "percent_duplicates": 6.795068379147224,
+                "percent_fails": 18.181818181818183
+            },
+            "SRR13739582_1": {
+                "total_sequences": 5795794.0,
+                "percent_gc": 45.0,
+                "avg_sequence_length": 126.66914041458341,
+                "median_sequence_length": 151,
+                "percent_duplicates": 15.142061014794066,
+                "percent_fails": 9.090909090909092
+            },
+            "SRR13739582_2": {
+                "total_sequences": 5795794.0,
+                "percent_gc": 45.0,
+                "avg_sequence_length": 126.88579321487272,
+                "median_sequence_length": 151,
+                "percent_duplicates": 14.752279511504497,
+                "percent_fails": 9.090909090909092
+            },
+            "SRR13739583_1": {
+                "total_sequences": 7326570.0,
+                "percent_gc": 43.0,
+                "avg_sequence_length": 124.91660627005542,
+                "median_sequence_length": 151,
+                "percent_duplicates": 31.004036542217264,
+                "percent_fails": 18.181818181818183
+            },
+            "SRR13739583_2": {
+                "total_sequences": 7326570.0,
+                "percent_gc": 43.0,
+                "avg_sequence_length": 125.16747973471898,
+                "median_sequence_length": 151,
+                "percent_duplicates": 30.31915253984627,
+                "percent_fails": 18.181818181818183
+            }
+        }
+    },
+    "report_general_stats_headers": {
+        "fastqc": {
+            "percent_duplicates": {
+                "title": "Dups",
+                "description": "% duplicate reads",
+                "max": 100,
+                "min": 0,
+                "suffix": "%",
+                "scale": "RdYlGn-rev",
+                "namespace": "FastQC",
+                "clean_rid": "fastqc-percent_duplicates",
+                "rid": "fastqc-percent_duplicates",
+                "placement": 1000
+            },
+            "percent_gc": {
+                "title": "GC",
+                "description": "Average % GC content",
+                "max": 100,
+                "min": 0,
+                "suffix": "%",
+                "scale": "PuRd",
+                "format": "{:,.1f}",
+                "namespace": "FastQC",
+                "clean_rid": "fastqc-percent_gc",
+                "rid": "fastqc-percent_gc",
+                "placement": 1000
+            },
+            "avg_sequence_length": {
+                "title": "Avg len",
+                "description": "Average read length",
+                "min": 0,
+                "suffix": " bp",
+                "scale": "RdYlGn",
+                "format": "{:,.0f}",
+                "hidden": true,
+                "namespace": "FastQC",
+                "clean_rid": "fastqc-avg_sequence_length",
+                "rid": "fastqc-avg_sequence_length",
+                "placement": 1000
+            },
+            "median_sequence_length": {
+                "title": "Median len",
+                "description": "Median read length",
+                "min": 0,
+                "suffix": " bp",
+                "scale": "RdYlGn",
+                "format": "{:,.0f}",
+                "hidden": true,
+                "namespace": "FastQC",
+                "clean_rid": "fastqc-median_sequence_length",
+                "rid": "fastqc-median_sequence_length",
+                "placement": 1000
+            },
+            "percent_fails": {
+                "title": "Failed",
+                "description": "Percentage of modules failed in FastQC report (includes those not plotted here)",
+                "max": 100,
+                "min": 0,
+                "suffix": "%",
+                "scale": "Reds",
+                "format": "{:,.0f}",
+                "hidden": true,
+                "namespace": "FastQC",
+                "clean_rid": "fastqc-percent_fails",
+                "rid": "fastqc-percent_fails",
+                "placement": 1000
+            },
+            "total_sequences": {
+                "title": "Seqs",
+                "shared_key": "read_count",
+                "description": "Total sequences (millions)",
+                "min": 0,
+                "scale": "Blues",
+                "namespace": "FastQC",
+                "clean_rid": "fastqc-total_sequences",
+                "rid": "fastqc-total_sequences",
+                "modify": null,
+                "suffix": " M",
+                "placement": 1000
+            }
+        }
+    },
+    "report_creation_date": "2026-12-13, 09:43 UTC",
+    "report_plot_data": {},
+    "config_analysis_dir": [
+        "./results/raw_reads/QC/fastqc"
+    ],
+    "config_git_hash": null,
+    "config_intro_text": null,
+    "config_report_comment": null,
+    "config_report_header_info": null,
+    "config_script_path": "/opt/miniconda3/envs/sratoolkits/lib/python3.13/site-packages/multiqc",
+    "config_short_version": "1.35",
+    "config_subtitle": null,
+    "config_title": null,
+    "config_version": "1.35",
+    "config_output_dir": "/content/ShotgunMetagenomics/results/raw_reads/QC/multiqc/static_plts",
+    "config_sample_names_rename": [],
+    "config_sample_names_rename_buttons": [],
+    "config_analysis_dir_abs": [
+        "/content/ShotgunMetagenomics/results/raw_reads/QC/fastqc"
+    ],
+    "report_saved_raw_data": {
+        "multiqc_fastqc": {
+            "SRR13739581_1": {
+                "Filename": "SRR13739581_1.fastq.gz",
+                "File type": "Conventional base calls",
+                "Encoding": "Sanger / Illumina 1.9",
+                "Total Sequences": 4667289.0,
+                "Total Bases": "572.9 Mbp",
+                "Sequence length": "35-151",
+                "Mean Length": 122.0,
+                "Median Length": 149.0,
+                "%GC": 44.0,
+                "total_deduplicated_percentage": 93.22752637967608,
+                "avg_sequence_length": 122.84175481741113,
+                "median_sequence_length": 147,
+                "basic_statistics": "pass",
+                "per_base_sequence_quality": "pass",
+                "per_tile_sequence_quality": "pass",
+                "per_sequence_quality_scores": "pass",
+                "per_base_sequence_content": "fail",
+                "per_sequence_gc_content": "warn",
+                "per_base_n_content": "pass",
+                "sequence_length_distribution": "warn",
+                "sequence_duplication_levels": "pass",
+                "overrepresented_sequences": "fail",
+                "adapter_content": "pass"
+            },
+            "SRR13739581_2": {
+                "Filename": "SRR13739581_2.fastq.gz",
+                "File type": "Conventional base calls",
+                "Encoding": "Sanger / Illumina 1.9",
+                "Total Sequences": 4667289.0,
+                "Total Bases": "573.9 Mbp",
+                "Sequence length": "35-151",
+                "Mean Length": 122.0,
+                "Median Length": 149.0,
+                "%GC": 44.0,
+                "total_deduplicated_percentage": 93.20493162085278,
+                "avg_sequence_length": 123.06090794891853,
+                "median_sequence_length": 147,
+                "basic_statistics": "pass",
+                "per_base_sequence_quality": "pass",
+                "per_tile_sequence_quality": "pass",
+                "per_sequence_quality_scores": "pass",
+                "per_base_sequence_content": "fail",
+                "per_sequence_gc_content": "warn",
+                "per_base_n_content": "pass",
+                "sequence_length_distribution": "warn",
+                "sequence_duplication_levels": "pass",
+                "overrepresented_sequences": "fail",
+                "adapter_content": "pass"
+            },
+            "SRR13739582_1": {
+                "Filename": "SRR13739582_1.fastq.gz",
+                "File type": "Conventional base calls",
+                "Encoding": "Sanger / Illumina 1.9",
+                "Total Sequences": 5795794.0,
+                "Total Bases": "733.6 Mbp",
+                "Sequence length": "35-151",
+                "Mean Length": 126.0,
+                "Median Length": 150.0,
+                "%GC": 45.0,
+                "total_deduplicated_percentage": 84.85793898520593,
+                "avg_sequence_length": 126.66914041458341,
+                "median_sequence_length": 151,
+                "basic_statistics": "pass",
+                "per_base_sequence_quality": "pass",
+                "per_tile_sequence_quality": "pass",
+                "per_sequence_quality_scores": "pass",
+                "per_base_sequence_content": "fail",
+                "per_sequence_gc_content": "pass",
+                "per_base_n_content": "pass",
+                "sequence_length_distribution": "warn",
+                "sequence_duplication_levels": "pass",
+                "overrepresented_sequences": "warn",
+                "adapter_content": "pass"
+            },
+            "SRR13739582_2": {
+                "Filename": "SRR13739582_2.fastq.gz",
+                "File type": "Conventional base calls",
+                "Encoding": "Sanger / Illumina 1.9",
+                "Total Sequences": 5795794.0,
+                "Total Bases": "734.9 Mbp",
+                "Sequence length": "35-151",
+                "Mean Length": 126.0,
+                "Median Length": 150.0,
+                "%GC": 45.0,
+                "total_deduplicated_percentage": 85.2477204884955,
+                "avg_sequence_length": 126.88579321487272,
+                "median_sequence_length": 151,
+                "basic_statistics": "pass",
+                "per_base_sequence_quality": "pass",
+                "per_tile_sequence_quality": "pass",
+                "per_sequence_quality_scores": "pass",
+                "per_base_sequence_content": "fail",
+                "per_sequence_gc_content": "pass",
+                "per_base_n_content": "pass",
+                "sequence_length_distribution": "warn",
+                "sequence_duplication_levels": "pass",
+                "overrepresented_sequences": "warn",
+                "adapter_content": "pass"
+            },
+            "SRR13739583_1": {
+                "Filename": "SRR13739583_1.fastq.gz",
+                "File type": "Conventional base calls",
+                "Encoding": "Sanger / Illumina 1.9",
+                "Total Sequences": 7326570.0,
+                "Total Bases": "914.5 Mbp",
+                "Sequence length": "35-151",
+                "Mean Length": 124.0,
+                "Median Length": 150.0,
+                "%GC": 43.0,
+                "total_deduplicated_percentage": 68.99596345778274,
+                "avg_sequence_length": 124.91660627005542,
+                "median_sequence_length": 151,
+                "basic_statistics": "pass",
+                "per_base_sequence_quality": "pass",
+                "per_tile_sequence_quality": "pass",
+                "per_sequence_quality_scores": "pass",
+                "per_base_sequence_content": "fail",
+                "per_sequence_gc_content": "warn",
+                "per_base_n_content": "pass",
+                "sequence_length_distribution": "warn",
+                "sequence_duplication_levels": "warn",
+                "overrepresented_sequences": "fail",
+                "adapter_content": "pass"
+            },
+            "SRR13739583_2": {
+                "Filename": "SRR13739583_2.fastq.gz",
+                "File type": "Conventional base calls",
+                "Encoding": "Sanger / Illumina 1.9",
+                "Total Sequences": 7326570.0,
+                "Total Bases": "916.4 Mbp",
+                "Sequence length": "35-151",
+                "Mean Length": 125.0,
+                "Median Length": 150.0,
+                "%GC": 43.0,
+                "total_deduplicated_percentage": 69.68084746015373,
+                "avg_sequence_length": 125.16747973471898,
+                "median_sequence_length": 151,
+                "basic_statistics": "pass",
+                "per_base_sequence_quality": "pass",
+                "per_tile_sequence_quality": "pass",
+                "per_sequence_quality_scores": "pass",
+                "per_base_sequence_content": "fail",
+                "per_sequence_gc_content": "warn",
+                "per_base_n_content": "pass",
+                "sequence_length_distribution": "warn",
+                "sequence_duplication_levels": "warn",
+                "overrepresented_sequences": "fail",
+                "adapter_content": "pass"
+            }
+        },
+        "multiqc_general_stats": {
+            "SRR13739581_1": {
+                "fastqc-percent_duplicates": 6.772473620323922,
+                "fastqc-percent_gc": 44.0,
+                "fastqc-avg_sequence_length": 122.84175481741113,
+                "fastqc-median_sequence_length": 147,
+                "fastqc-percent_fails": 18.181818181818183,
+                "fastqc-total_sequences": 4.667288999999999
+            },
+            "SRR13739581_2": {
+                "fastqc-percent_duplicates": 6.795068379147224,
+                "fastqc-percent_gc": 44.0,
+                "fastqc-avg_sequence_length": 123.06090794891853,
+                "fastqc-median_sequence_length": 147,
+                "fastqc-percent_fails": 18.181818181818183,
+                "fastqc-total_sequences": 4.667288999999999
+            },
+            "SRR13739582_1": {
+                "fastqc-percent_duplicates": 15.142061014794066,
+                "fastqc-percent_gc": 45.0,
+                "fastqc-avg_sequence_length": 126.66914041458341,
+                "fastqc-median_sequence_length": 151,
+                "fastqc-percent_fails": 9.090909090909092,
+                "fastqc-total_sequences": 5.795794
+            },
+            "SRR13739582_2": {
+                "fastqc-percent_duplicates": 14.752279511504497,
+                "fastqc-percent_gc": 45.0,
+                "fastqc-avg_sequence_length": 126.88579321487272,
+                "fastqc-median_sequence_length": 151,
+                "fastqc-percent_fails": 9.090909090909092,
+                "fastqc-total_sequences": 5.795794
+            },
+            "SRR13739583_1": {
+                "fastqc-percent_duplicates": 31.004036542217264,
+                "fastqc-percent_gc": 43.0,
+                "fastqc-avg_sequence_length": 124.91660627005542,
+                "fastqc-median_sequence_length": 151,
+                "fastqc-percent_fails": 18.181818181818183,
+                "fastqc-total_sequences": 7.326569999999999
+            },
+            "SRR13739583_2": {
+                "fastqc-percent_duplicates": 30.31915253984627,
+                "fastqc-percent_gc": 43.0,
+                "fastqc-avg_sequence_length": 125.16747973471898,
+                "fastqc-median_sequence_length": 151,
+                "fastqc-percent_fails": 18.181818181818183,
+                "fastqc-total_sequences": 7.326569999999999
+            }
+        }
+    }
+}

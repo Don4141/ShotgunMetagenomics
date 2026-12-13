@@ -1,0 +1,61 @@
+
+# Raw sequencing data
+data/raw_reads/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+
+# Temporary files
+tmp/
+*.tmp
+
+# Conda environments
+.conda/
+
+# Credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw sequencing data
+data/raw_reads/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+
+# Software installers
+Miniconda3-*.sh
+Miniforge3-*.sh
+
+# Reference databases
+databases/
+
+# Alignment files
+*.sam
+*.bam
+*.bai
+*.cram
+
+# Temporary files
+tmp/
+*.tmp
+
+# Credentials
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
