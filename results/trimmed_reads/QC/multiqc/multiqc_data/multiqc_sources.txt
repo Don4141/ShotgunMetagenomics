@@ -1,0 +1,7 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR13739581_1	/content/ShotgunMetagenomics/results/trimmed_reads/QC/fastqc/SRR13739581_1.trimmed_fastqc.zip
+FastQC	all_sections	SRR13739581_2	/content/ShotgunMetagenomics/results/trimmed_reads/QC/fastqc/SRR13739581_2.trimmed_fastqc.zip
+FastQC	all_sections	SRR13739582_1	/content/ShotgunMetagenomics/results/trimmed_reads/QC/fastqc/SRR13739582_1.trimmed_fastqc.zip
+FastQC	all_sections	SRR13739582_2	/content/ShotgunMetagenomics/results/trimmed_reads/QC/fastqc/SRR13739582_2.trimmed_fastqc.zip
+FastQC	all_sections	SRR13739583_1	/content/ShotgunMetagenomics/results/trimmed_reads/QC/fastqc/SRR13739583_1.trimmed_fastqc.zip
+FastQC	all_sections	SRR13739583_2	/content/ShotgunMetagenomics/results/trimmed_reads/QC/fastqc/SRR13739583_2.trimmed_fastqc.zip

@@ -1,0 +1,7 @@
+Sample	Top overrepresented sequence	Sum of remaining overrepresented sequences
+SRR13739581_1	1.39	0.1499999999999999
+SRR13739581_2	1.37	0.25
+SRR13739582_1	0.87	0.0
+SRR13739582_2	0.85	0.0
+SRR13739583_1	1.26	0.0
+SRR13739583_2	1.24	0.0
